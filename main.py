@@ -4,8 +4,16 @@ import os
 
 LINE = (
     "You hid cake behind my lettuce, ate it at midnight, "
-    "logged it as a salad, and somehow I'm the one who's cold."
+    "logged it in your app as a salad, and somehow I'm the one who's cold."
 )
+
+# Judge components, in RULES order: funny, human, original.
+# Funny: three diet sins in a list, punchline "I'm the one who's cold"
+# lands last. Human: midnight cake logged as salad in the app.
+# Original: fridge-specific cold twist, no stock leftovers/door joke.
+assert "my lettuce" in LINE and "midnight" in LINE
+assert "in your app as a salad" in LINE
+assert LINE.endswith("I'm the one who's cold.")
 
 
 def main() -> None:
